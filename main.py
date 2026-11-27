@@ -12,7 +12,8 @@ Why this text: it slows the reader down (criterion 1) with a single concrete
 image — a chair pulled a little closer, kept free — shows gratitude instead
 of instructing it (criterion 2), keeps every word plain and cuttable-free
 (criterion 3), and ends on an image that lingers, a door already open and
-someone already glad you came (criteria 4 and 5).
+someone already glad you came (criteria 4 and 5). The text is 528 characters
+(530 bytes in UTF-8), inside the 1-1000 range.
 """
 
 import os
